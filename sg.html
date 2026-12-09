@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<link rel="apple-touch-icon" href="sg-icon.png">
+<meta name="apple-mobile-web-app-title" content="新加坡行程">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>新加坡行程</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FFFCF6;color:#3E3A39;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;padding:24px;box-sizing:border-box}
+  main{max-width:360px;text-align:center}
+  img{width:120px;height:120px;border-radius:27px;border:3px solid #3E3A39}
+  h1{font-size:24px;margin:16px 0 8px}
+  ol{text-align:left;font-size:16px;line-height:1.8;padding-left:1.3em;margin:12px 0 20px}
+  a{display:inline-block;background:#F6D27A;color:#3E3A39;border:3px solid #3E3A39;border-radius:99px;padding:12px 22px;font-size:17px;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <img src="sg-icon.png" alt="">
+  <h1>新加坡行程</h1>
+  <ol>
+    <li>按 Safari 下面的「分享」</li>
+    <li>選「加入主畫面」</li>
+    <li>預覽是這個圖示就按「新增」</li>
+  </ol>
+  <a href="singapore-1214.html">直接打開行程</a>
+</main>
+<script>
+  // 主畫面的捷徑會記住加入當下的網址：先把網址改成 ?go，之後從主畫面點進來就直接跳到行程頁
+  if (location.search.indexOf('go') > -1) location.replace('singapore-1214.html');
+  else history.replaceState(null, '', location.pathname + '?go');
+</script>
+</body>
+</html>
