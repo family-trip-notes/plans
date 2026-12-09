@@ -1,0 +1,22 @@
+{
+ "name": "新加坡行程",
+ "short_name": "新加坡行程",
+ "start_url": "singapore-1214.html",
+ "scope": "./",
+ "display": "browser",
+ "background_color": "#FFFCF6",
+ "theme_color": "#A8D3E6",
+ "icons": [
+  {
+   "src": "singapore-1214-icon.png?v=2",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "singapore-1214-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
